@@ -1,0 +1,10 @@
+C:\Users\Usuario\Desktop\exploits\App de configurar disco duro\Disabler Disk\Disabler Disk\bin\Debug\Disabler Disk.exe.config
+C:\Users\Usuario\Desktop\exploits\App de configurar disco duro\Disabler Disk\Disabler Disk\bin\Debug\Disabler Disk.exe
+C:\Users\Usuario\Desktop\exploits\App de configurar disco duro\Disabler Disk\Disabler Disk\bin\Debug\Disabler Disk.pdb
+C:\Users\Usuario\Desktop\exploits\App de configurar disco duro\Disabler Disk\Disabler Disk\obj\Debug\Disabler Disk.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\exploits\App de configurar disco duro\Disabler Disk\Disabler Disk\obj\Debug\Disabler_Disk.Form1.resources
+C:\Users\Usuario\Desktop\exploits\App de configurar disco duro\Disabler Disk\Disabler Disk\obj\Debug\Disabler_Disk.Properties.Resources.resources
+C:\Users\Usuario\Desktop\exploits\App de configurar disco duro\Disabler Disk\Disabler Disk\obj\Debug\Disabler Disk.csproj.GenerateResource.cache
+C:\Users\Usuario\Desktop\exploits\App de configurar disco duro\Disabler Disk\Disabler Disk\obj\Debug\Disabler Disk.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\exploits\App de configurar disco duro\Disabler Disk\Disabler Disk\obj\Debug\Disabler Disk.exe
+C:\Users\Usuario\Desktop\exploits\App de configurar disco duro\Disabler Disk\Disabler Disk\obj\Debug\Disabler Disk.pdb
